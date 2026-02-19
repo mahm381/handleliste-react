@@ -1,0 +1,36 @@
+/* Root CSS variables and global font settings */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #213547;
+  background-color: #2a2a2a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Box sizing for all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Body layout and spacing */
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Root element - main React app container */
+#root {
+  width: 30%;
+  margin: 0 auto;
+  text-align: left;
+}
